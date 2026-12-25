@@ -1,0 +1,29 @@
+group,metric,sql_value,independent_value,tolerance,result
+Số lượng,Tổng listing (dim_listings vs file gốc),30922.0,30922.0,0.0,PASS
+Số lượng,Số listing_id khác nhau,30922.0,30922.0,0.0,PASS
+Số lượng,Tổng review (fact_reviews_monthly vs file gốc),721646.0,721646.0,0.0,PASS
+Số lượng,Số host khác nhau (dim_hosts vs file gốc),7989.0,7989.0,0.0,PASS
+Số lượng,Số dòng calendar (raw_calendar vs file gốc),11286530.0,11286530.0,0.0,PASS
+Giá,Số listing giá hợp lệ (ok),28331.0,28331.0,0.0,PASS
+Giá,Số listing thiếu giá,2259.0,2259.0,0.0,PASS
+Giá,Số listing giá trên 20.000,235.0,235.0,0.0,PASS
+Giá,Số listing giá dưới 300,97.0,97.0,0.0,PASS
+Giá,Giá trung vị toàn thị trường (giá hợp lệ),1600.0,1600.0,1e-06,PASS
+Giá theo quận,Sai lệch lớn nhất giữa 2 cách tính (50 quận),0.0,0.0,1e-06,PASS
+Host,Số host có từ 5 listing trở lên,1377.0,1377.0,0.0,PASS
+Host,Số listing thuộc host 5+,20814.0,20814.0,0.0,PASS
+Host,Tỷ lệ listing thuộc host 5+ (%),67.31129939848651,67.31129939848651,1e-06,PASS
+Host,Số listing của Superhost,11387.0,11387.0,0.0,PASS
+Review,Số review năm 2019,55945.0,55945.0,0.0,PASS
+Review,Số review năm 2020,17093.0,17093.0,0.0,PASS
+Review,Số review năm 2023,90660.0,90660.0,0.0,PASS
+Review,Số review năm 2025,158496.0,158496.0,0.0,PASS
+Calendar,Tỷ lệ ngày bị khóa trung bình 365 ngày (%),25.46029040812478,25.460154715399682,0.1,PASS
+Calendar,Tỷ lệ ngày bị khóa trung bình 30 ngày tới (%),32.60856995019677,32.61128131648841,0.1,PASS
+Calendar,Tỷ lệ ngày bị khóa trung bình 90 ngày tới (%),25.48072246296935,25.48689104784266,0.1,PASS
+Calendar,Số listing có dữ liệu lịch,30922.0,30922.0,0.0,PASS
+Nhất quán,Tổng 4 nhóm price_flag bằng tổng listing,30922.0,30922.0,0.0,PASS
+Nhất quán,Tổng listing cộng từ dim_hosts bằng tổng listing,30922.0,30922.0,0.0,PASS
+Nhất quán,Số quận trong dim_listings nằm ngoài danh sách 50 quận,0.0,0.0,0.0,PASS
+Nhất quán,Số giá âm hoặc bằng 0,0.0,0.0,0.0,PASS
+Nhất quán,Listing có điểm rating nhưng không có review,0.0,0.0,0.0,PASS
